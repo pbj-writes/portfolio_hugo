@@ -4,7 +4,7 @@ name: Deploy Hugo site to Pages
 
 env:
   # Tool versions. Keep HUGO_VERSION in sync with the local install (brew).
-  HUGO_VERSION: "0.169.0"
+  HUGO_VERSION: "0.172.3"
   DART_SASS_VERSION: "1.106.1"
   TZ: America/Los_Angeles
 

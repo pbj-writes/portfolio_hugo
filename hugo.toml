@@ -72,10 +72,10 @@ weight = 15
 divider_below = true
 
 [[languages.en.menu.main]]
-identifier = "docs-as-code"
-name = "Project: Docs-as-Code"
+identifier = "victoria-park"
+name = "Project: Victoria Park Website"
 parent = "portfolio"
-url = "https://dac.pbjwrites.info"
+pageRef = "/portfolio/victoria-park"
 weight = 16
 
 [languages.en.menu.main.params.paige]
